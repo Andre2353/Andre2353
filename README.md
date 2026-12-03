@@ -1,51 +1,59 @@
 <div align="center">
 
-# André Passos
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=200&section=header&text=Andr%C3%A9%20Passos&fontSize=58&fontColor=A855F7&fontAlignY=45&animation=fadeIn" alt="André Passos" />
 
-**Desenvolvedor Full-Stack & Mobile | Java • Spring Boot • React • React Native**
+<a href="https://github.com/Andre2353">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-Stack+%26+Mobile+%7C+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React;Tech+Lead+%26+Scrum+Master+%40+ProHuari;Interfaces+interativas+com+React%2C+Three.js+%26+React+Native;Nenhum+custo+grande+demais+para+um+c%C3%B3digo+limpo." alt="Typing SVG" />
+</a>
 
-Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Andre2353-181717?style=for-the-badge&logo=github)](https://github.com/Andre2353)
-[![Organização](https://img.shields.io/badge/Org-ProHuari-0A66C2?style=for-the-badge&logo=github)](https://github.com/ProHuari)
-[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Andre2353-0D1117?style=for-the-badge&logo=github&logoColor=C084FC)](https://github.com/Andre2353)
+[![Organização](https://img.shields.io/badge/Org-ProHuari-0D1117?style=for-the-badge&logo=github&logoColor=A855F7)](https://github.com/ProHuari)
+[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-0D1117?style=for-the-badge&logo=googlemaps&logoColor=C084FC)](#)
 
 </div>
 
----
+<p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### Stack Técnica
+### ❖ Sobre Mim
+
+Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos, conduzindo entregas do banco de dados relacional à interface em produção.
+
+<p align="center">✦ ────────── ◈ ────────── ✦</p>
+
+### ❖ Stack Técnica
 
 **Back-End & Banco de Dados**
-![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Java](https://img.shields.io/badge/Java_25-0D1117?style=flat-square&logo=openjdk&logoColor=C084FC)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=A855F7)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=flat-square&logo=spring&logoColor=C084FC)
+![Hibernate](https://img.shields.io/badge/Hibernate-0D1117?style=flat-square&logo=hibernate&logoColor=E9D5FF)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=A855F7)
+![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-0D1117?style=flat-square&logo=swagger&logoColor=C084FC)
+![Maven](https://img.shields.io/badge/Maven-0D1117?style=flat-square&logo=apachemaven&logoColor=E9D5FF)
 
 **Front-End & Mobile**
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js_/_R3F-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-0D1117?style=flat-square&logo=javascript&logoColor=C084FC)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=A855F7)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=C084FC)
+![Vite](https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=A855F7)
+![Three.js](https://img.shields.io/badge/Three.js_/_R3F-0D1117?style=flat-square&logo=threedotjs&logoColor=F3E8FF)
+![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=C084FC)
+![Expo](https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=F3E8FF)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=C084FC)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=A855F7)
 
 **Ferramentas, Cloud & IA**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI_/_MCP-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=C084FC)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=A855F7)
+![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=F3E8FF)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D1117?style=flat-square&logo=googlecloud&logoColor=C084FC)
+![Gemini](https://img.shields.io/badge/Gemini_AI_/_MCP-0D1117?style=flat-square&logo=googlegemini&logoColor=A855F7)
 
----
+<p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### Projetos em Destaque
+### ❖ Projetos em Destaque
 
 | Projeto | Escopo & Entrega Técnica | Stack |
 | :--- | :--- | :--- |
@@ -58,31 +66,33 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 
 > Outros repositórios de arquitetura back-end e modelagem relacional: **[NexusPay](https://github.com/Andre2353/nexuspay-bcd)**, **[API de Almoxarifado](https://github.com/Andre2353/Api_almoxerifado)**, **[TechStore](https://github.com/Andre2353/TechStore)** e **[To-Do List IA](https://github.com/Andre2353/to_list_ia)**.
 
----
+<p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### Formação & Certificações
+### ❖ Formação & Certificações
 
-* **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle *(2025 – 2027)*
-* **Santander Bootcamp 2026 — Engenharia de Software Back-End com Java** — DIO & Santander Open Academy
-* **Google Cloud Capacita+ — Construa com o Gemini** — Google Cloud & Comunidade GEAR
-* **AI Weekend — Inteligência Artificial, Agents & MCP** — SENAI Suíço-Brasileira
+- **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle *(2025 – 2027)*
+- **Santander Bootcamp 2026 — Engenharia de Software Back-End com Java** — DIO & Santander Open Academy
+- **Google Cloud Capacita+ — Construa com o Gemini** — Google Cloud & Comunidade GEAR
+- **AI Weekend — Inteligência Artificial, Agents & MCP** — SENAI Suíço-Brasileira
 
----
+<p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### Métricas & Contribuições
-
-### Métricas & Contribuições
+### ❖ Métricas & Contribuições
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Andre2353&theme=dark&background=0D1117&border=30363D&ring=2EA44F&fire=2EA44F&currStreakLabel=2EA44F&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E&locale=pt_BR" alt="Sequência de Contribuições de André Passos" />
+<img src="https://streak-stats.demolab.com/?user=Andre2353&theme=dark&background=0D1117&border=30363D&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideNums=F3E8FF&currStreakNum=F3E8FF&sideLabels=8B949E&dates=8B949E&locale=pt_BR" alt="Sequência de Contribuições de André Passos" />
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-  <img alt="Gráfico 3D de Contribuições no GitHub" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg" />
+  <img alt="Gráfico 3D de Contribuições no GitHub" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 </picture>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=100&section=footer" alt="Footer André Passos" />
 
 </div>
