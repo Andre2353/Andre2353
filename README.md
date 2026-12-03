@@ -53,7 +53,7 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 | **[Projeto F1 — Ayrton Senna 3D](https://github.com/Andre2353/projeto-f1)** | Experiência web interativa em 3D com visualização espacial e referências de telemetria da McLaren MP4/4. | `React` `TypeScript` `Three.js` `React Three Fiber` |
 | **[AutoLog](https://github.com/Andre2353/AutoLog)** | Sistema de controle operacional e rastreabilidade com módulos dedicados à gestão de lotes. | `Java` `Spring Boot` `SQL` |
 | **Doce Lar API** | API REST completa para gestão de catálogo, pedidos e fluxo de confeitaria, com documentação interativa de endpoints. | `Java 25` `Spring Boot` `MySQL` `Swagger UI` |
-| **Ponto da Esfirra App** | Protótipo de aplicativo mobile de delivery com fluxo de catálogo, carrinho e experiência nativa. | `React Native` `Expo` `JavaScript` |
+| **Ponto da Esfirra App** | Aplicativo mobile de delivery com fluxo de catálogo, carrinho e experiência nativa. | `React Native` `Expo` `JavaScript` |
 | **Alicerce Estrutura** | Website institucional desenvolvido e entregue em produção para empresa de engenharia e construção estrutural. | `HTML5` `CSS3` `JavaScript` |
 
 > Outros repositórios de arquitetura back-end e modelagem relacional: **[NexusPay](https://github.com/Andre2353/nexuspay-bcd)**, **[API de Almoxarifado](https://github.com/Andre2353/Api_almoxerifado)**, **[TechStore](https://github.com/Andre2353/TechStore)** e **[To-Do List IA](https://github.com/Andre2353/to_list_ia)**.
@@ -69,11 +69,19 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 
 ---
 
-### Métricas no GitHub
+### Métricas & Contribuições
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Andre2353&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de André Passos" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre2353&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas por André Passos" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Andre2353&show_icons=true&theme=github_dark&bg_color=0D1117&border_color=30363D&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de André Passos" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre2353&layout=compact&theme=github_dark&bg_color=0D1117&border_color=30363D" alt="Linguagens mais usadas por André Passos" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+  <img alt="Gráfico 3D de Contribuições no GitHub" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+</picture>
 
 </div>
