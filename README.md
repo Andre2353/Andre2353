@@ -71,10 +71,11 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 
 ### Métricas & Contribuições
 
+### Métricas & Contribuições
+
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Andre2353&show_icons=true&theme=github_dark&bg_color=0D1117&border_color=30363D&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de André Passos" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre2353&layout=compact&theme=github_dark&bg_color=0D1117&border_color=30363D" alt="Linguagens mais usadas por André Passos" />
+<img src="https://streak-stats.demolab.com/?user=Andre2353&theme=dark&background=0D1117&border=30363D&ring=2EA44F&fire=2EA44F&currStreakLabel=2EA44F&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E&locale=pt_BR" alt="Sequência de Contribuições de André Passos" />
 
 <br/><br/>
 
