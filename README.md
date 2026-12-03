@@ -8,52 +8,58 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Andre2353-0D1117?style=for-the-badge&logo=github&logoColor=C084FC)](https://github.com/Andre2353)
-[![Organização](https://img.shields.io/badge/Org-ProHuari-0D1117?style=for-the-badge&logo=github&logoColor=A855F7)](https://github.com/ProHuari)
-[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-0D1117?style=for-the-badge&logo=googlemaps&logoColor=C084FC)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Andre2353-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andre2353)
+[![Organização](https://img.shields.io/badge/Org-ProHuari-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProHuari)
+[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### ❖ Sobre Mim
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=52&text=%E2%9D%96%20Sobre%20Mim&fontSize=24&fontColor=A855F7&fontAlignY=55" alt="Sobre Mim" />
+</div>
 
 Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos, conduzindo entregas do banco de dados relacional à interface em produção.
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### ❖ Stack Técnica
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=52&text=%E2%9D%96%20Stack%20T%C3%A9cnica&fontSize=24&fontColor=A855F7&fontAlignY=55" alt="Stack Técnica" />
+</div>
 
 **Back-End & Banco de Dados**
-![Java](https://img.shields.io/badge/Java_25-0D1117?style=flat-square&logo=openjdk&logoColor=C084FC)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=A855F7)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=flat-square&logo=spring&logoColor=C084FC)
-![Hibernate](https://img.shields.io/badge/Hibernate-0D1117?style=flat-square&logo=hibernate&logoColor=E9D5FF)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=A855F7)
-![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-0D1117?style=flat-square&logo=swagger&logoColor=C084FC)
-![Maven](https://img.shields.io/badge/Maven-0D1117?style=flat-square&logo=apachemaven&logoColor=E9D5FF)
+![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
 **Front-End & Mobile**
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-0D1117?style=flat-square&logo=javascript&logoColor=C084FC)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=A855F7)
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=C084FC)
-![Vite](https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=A855F7)
-![Three.js](https://img.shields.io/badge/Three.js_/_R3F-0D1117?style=flat-square&logo=threedotjs&logoColor=F3E8FF)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=C084FC)
-![Expo](https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=F3E8FF)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=C084FC)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=A855F7)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js_/_R3F-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Ferramentas, Cloud & IA**
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=C084FC)
-![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=A855F7)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=F3E8FF)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D1117?style=flat-square&logo=googlecloud&logoColor=C084FC)
-![Gemini](https://img.shields.io/badge/Gemini_AI_/_MCP-0D1117?style=flat-square&logo=googlegemini&logoColor=A855F7)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI_/_MCP-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### ❖ Projetos em Destaque
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=52&text=%E2%9D%96%20Projetos%20em%20Destaque&fontSize=24&fontColor=A855F7&fontAlignY=55" alt="Projetos em Destaque" />
+</div>
 
 | Projeto | Escopo & Entrega Técnica | Stack |
 | :--- | :--- | :--- |
@@ -68,7 +74,9 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### ❖ Formação & Certificações
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=52&text=%E2%9D%96%20Forma%C3%A7%C3%A3o%20%26%20Certifica%C3%A7%C3%B5es&fontSize=24&fontColor=A855F7&fontAlignY=55" alt="Formação & Certificações" />
+</div>
 
 - **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle *(2025 – 2027)*
 - **Santander Bootcamp 2026 — Engenharia de Software Back-End com Java** — DIO & Santander Open Academy
@@ -77,7 +85,9 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025�
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-### ❖ Métricas & Contribuições
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=52&text=%E2%9D%96%20M%C3%A9tricas%20%26%20Contribui%C3%A7%C3%B5es&fontSize=24&fontColor=A855F7&fontAlignY=55" alt="Métricas & Contribuições" />
+</div>
 
 <div align="center">
 
