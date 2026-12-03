@@ -1,59 +1,79 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=181825&height=180&section=header&text=Andr%C3%A9%20Passos&fontSize=48&fontColor=cba6f7" alt="Banner André Passos" />
-  <p><strong>Estudante de Desenvolvimento de Sistemas | Back-end Java & Integração com IA</strong></p>
-  <p><img src="https://komarev.com/ghpvc/?username=andre2353&label=Visitas%20ao%20perfil&color=313244&style=flat-square" alt="Contador de visitas ao perfil" /></p>
+
+# André Passos
+
+**Desenvolvedor Full-Stack & Mobile | Java • Spring Boot • React • React Native**
+
+Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Andre2353-181717?style=for-the-badge&logo=github)](https://github.com/Andre2353)
+[![Organização](https://img.shields.io/badge/Org-ProHuari-0A66C2?style=for-the-badge&logo=github)](https://github.com/ProHuari)
+[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
 </div>
 
-## 👋 Sobre mim
+---
 
-Sou estudante do curso Técnico em **Desenvolvimento de Sistemas no SENAI Suíço-Brasileiro** (2025–2027) e participante do programa **Filhos do Futuro**, apoiado pela Biolab Farmacêutica.
+### Stack Técnica
 
-Tenho foco em desenvolvimento back-end com **Java e Spring Boot**, criação de APIs REST seguras (JWT), persistência de dados com **SQL/MySQL (JPA/Hibernate)** e integração com modelos de **IA Generativa (Google Gemini API)**. Atualmente, também venho expandindo minhas habilidades em **JavaScript** e integração front-end/back-end.
+**Back-End & Banco de Dados**
+![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
-🎯 **Busco oportunidades de entrada em tecnologia**, como Jovem Aprendiz de TI, estágio ou posições iniciais em desenvolvimento de sistemas/back-end.
+**Front-End & Mobile**
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js_/_R3F-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-## 🧰 Tecnologias e Ferramentas
+**Ferramentas, Cloud & IA**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI_/_MCP-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,py,js,mysql,linux,bash,git,github,idea,vscode,postman&theme=dark" alt="Skills" />
-</p>
+---
 
-- **Linguagens:** Java, Python, JavaScript, SQL
-- **Back-end & IA:** Spring Boot, APIs REST, Spring Security / JWT, Lombok, Google Gemini API
-- **Persistência:** MySQL, Spring Data JPA, Hibernate
-- **Sistemas & Ferramentas:** Linux/Bash, Git, GitHub, Maven, IntelliJ IDEA, VS Code, Postman
+### Projetos em Destaque
 
-## 🚀 Projetos em Destaque
+| Projeto | Escopo & Entrega Técnica | Stack |
+| :--- | :--- | :--- |
+| **[Huari](https://github.com/ProHuari)** *(Tech Lead & Scrum Master)* | Plataforma de educação cívica e transparência política com arquitetura desacoplada (`hu-service` + `hu-web`) e integração de dados públicos via APIs do **TCU**, **TSE** e **ViaCEP**. | `Java 25` `Spring Boot` `MySQL` `React` `Vite` |
+| **[Projeto F1 — Ayrton Senna 3D](https://github.com/Andre2353/projeto-f1)** | Experiência web interativa em 3D com visualização espacial e referências de telemetria da McLaren MP4/4. | `React` `TypeScript` `Three.js` `React Three Fiber` |
+| **[AutoLog](https://github.com/Andre2353/AutoLog)** | Sistema de controle operacional e rastreabilidade com módulos dedicados à gestão de lotes. | `Java` `Spring Boot` `SQL` |
+| **Doce Lar API** | API REST completa para gestão de catálogo, pedidos e fluxo de confeitaria, com documentação interativa de endpoints. | `Java 25` `Spring Boot` `MySQL` `Swagger UI` |
+| **Ponto da Esfirra App** | Protótipo de aplicativo mobile de delivery com fluxo de catálogo, carrinho e experiência nativa. | `React Native` `Expo` `JavaScript` |
+| **Alicerce Estrutura** | Website institucional desenvolvido e entregue em produção para empresa de engenharia e construção estrutural. | `HTML5` `CSS3` `JavaScript` |
 
-### [Huari.ia — Plataforma Educacional](https://github.com/ProHuari/hu-service)
-Projeto em equipe para uma plataforma de educação política e transparência pública. O back-end conta com arquitetura em camadas, autenticação JWT, validação com DTOs e integração com a API do Google Gemini, em fase de conexão com o front-end.
-- **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · JWT · Lombok · Google Gemini API · MySQL
+> Outros repositórios de arquitetura back-end e modelagem relacional: **[NexusPay](https://github.com/Andre2353/nexuspay-bcd)**, **[API de Almoxarifado](https://github.com/Andre2353/Api_almoxerifado)**, **[TechStore](https://github.com/Andre2353/TechStore)** e **[To-Do List IA](https://github.com/Andre2353/to_list_ia)**.
 
-### [AutoLog — Gestão e Controle de Lotes](https://github.com/Andre2353)
-Sistema em Java voltado para controle logístico e gerenciamento em painel de lotes.
-- **Stack:** Java · Git
+---
 
-### [API de Almoxarifado](https://github.com/Andre2353/Api_almoxerifado)
-API REST para gerenciamento de produtos, categorias e movimentações de estoque, aplicando boas práticas de persistência e organização em camadas.
-- **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · MySQL · Maven
+### Formação & Certificações
 
-### [NexusPay](https://github.com/Andre2353/nexuspay-bcd) & [TechStore](https://github.com/Andre2353/TechStore) — Modelagem SQL
-Projetos de modelagem e estruturação de bancos de dados relacionais voltados para cenários de e-commerce, transações financeiras, comissões e controle de saques.
-- **Stack:** SQL · Modelagem Relacional · MySQL
+* **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle *(2025 – 2027)*
+* **Santander Bootcamp 2026 — Engenharia de Software Back-End com Java** — DIO & Santander Open Academy
+* **Google Cloud Capacita+ — Construa com o Gemini** — Google Cloud & Comunidade GEAR
+* **AI Weekend — Inteligência Artificial, Agents & MCP** — SENAI Suíço-Brasileira
 
-## 📚 Formação e Certificações
+---
 
-- **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle (2025–2027)
-- **Programa Filhos do Futuro** — Biolab Farmacêutica
-- **Formação Complementar (SENAI Suíço-Brasileira):**
-  - Desenvolvimento de Aplicações com IA Generativa (2026)
-  - Desenvolvimento com JavaScript (2026)
-- **Certificações e Eventos:**
-  - **Capacita+ Construa com o Gemini** — Certificação Google Cloud (2026)
-  - **AI Weekend Technical Conference** — SENAI Suíço-Brasileira (2026)
+### Métricas no GitHub
 
-## 📫 Contato
+<div align="center">
 
-- **LinkedIn:** [André Passos dos Santos](https://www.linkedin.com/in/andr%C3%A9-passos-dos-santos-89573922a/)
-- **E-mail:** [andrepassosdossantos64@gmail.com](mailto:andrepassosdossantos64@gmail.com)
-- **GitHub:** [github.com/Andre2353](https://github.com/Andre2353)
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Andre2353&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de André Passos" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre2353&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas por André Passos" />
+
+</div>
