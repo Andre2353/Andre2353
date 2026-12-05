@@ -16,13 +16,13 @@
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20Sobre%20Mim&fontSize=24&fontColor=A855F7&fontAlign=10&fontAlignY=55" alt="Sobre Mim" />
+## ❖ Sobre Mim
 
 Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos, conduzindo entregas do banco de dados relacional à interface em produção.
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20Stack%20T%C3%A9cnica&fontSize=24&fontColor=A855F7&fontAlign=13&fontAlignY=55" alt="Stack Técnica" />
+## ❖ Stack Técnica
 
 **Back-End & Banco de Dados**
 ![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -53,7 +53,7 @@ Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira P
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20Projetos%20em%20Destaque&fontSize=24&fontColor=A855F7&fontAlign=19&fontAlignY=55" alt="Projetos em Destaque" />
+## ❖ Projetos em Destaque
 
 | Projeto | Escopo & Entrega Técnica | Stack |
 | :--- | :--- | :--- |
@@ -68,7 +68,7 @@ Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira P
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20Forma%C3%A7%C3%A3o%20%26%20Certifica%C3%A7%C3%B5es&fontSize=24&fontColor=A855F7&fontAlign=22&fontAlignY=55" alt="Formação & Certificações" />
+## ❖ Formação & Certificações
 
 - **Técnico em Desenvolvimento de Sistemas** — Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle *(2025 – 2027)*
 - **Santander Bootcamp 2026 — Engenharia de Software Back-End com Java** — DIO & Santander Open Academy
@@ -77,7 +77,7 @@ Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira P
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20M%C3%A9tricas%20%26%20Contribui%C3%A7%C3%B5es&fontSize=24&fontColor=A855F7&fontAlign=22&fontAlignY=55" alt="Métricas & Contribuições" />
+## ❖ Métricas & Contribuições
 
 <div align="center">
 
