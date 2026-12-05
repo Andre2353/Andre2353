@@ -93,6 +93,6 @@ Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira P
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=100&section=footer" alt="Footer André Passos" />
+<img width="100"% src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=100&section=footer" alt="Footer André Passos" />
 
 </div>
