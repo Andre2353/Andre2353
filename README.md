@@ -3,14 +3,14 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=200&section=header&text=Andr%C3%A9%20Passos&fontSize=58&fontColor=A855F7&fontAlignY=45&animation=fadeIn" alt="André Passos" />
 
 <a href="https://github.com/Andre2353">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-Stack+%26+Mobile+%7C+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React;Tech+Lead+%26+Scrum+Master+%40+ProHuari;Interfaces+interativas+com+React%2C+Three.js+%26+React+Native;Nenhum+custo+grande+demais+para+um+c%C3%B3digo+limpo." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-Stack+%26+Mobile+%7C+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React;Tech+Lead+%26+Scrum+Master+%40+ProHuari;Interfaces+interativas+com+React%2C+Three.js+%26+React+Native;Arquitetura+limpa%2C+APIs+s%C3%B3lidas+e+entrega+pr%C3%A1tica." alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Andre2353-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andre2353)
 [![Organização](https://img.shields.io/badge/Org-ProHuari-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProHuari)
-[![Localização](https://img.shields.io/badge/S%C3%A3o_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+![Localização](https://img.shields.io/badge/S%C3%A3o_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -93,6 +93,6 @@ Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira P
 
 <br/>
 
-<img width="100"% src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=100&section=footer" alt="Footer André Passos" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E1035&height=100&section=footer" alt="Footer André Passos" />
 
 </div>
