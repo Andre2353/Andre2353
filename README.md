@@ -10,7 +10,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Andre2353-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andre2353)
 [![Organização](https://img.shields.io/badge/Org-ProHuari-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProHuari)
-[![Localização](https://img.shields.io/badge/São_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Localização](https://img.shields.io/badge/S%C3%A3o_Paulo-Brasil-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=%E2%9D%96%20Sobre%20Mim&fontSize=24&fontColor=A855F7&fontAlign=10&fontAlignY=55" alt="Sobre Mim" />
 
-Técnico em Desenvolvimento de Sistemas pelo **SENAI Suíço-Brasileira** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos, conduzindo entregas do banco de dados relacional à interface em produção.
+Técnico em Desenvolvimento de Sistemas pela **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle** (2025–2027), com foco na construção de APIs REST escaláveis, aplicações web interativas e aplicativos mobile. Atuação prática como **Tech Lead** e **Scrum Master** em projetos colaborativos, conduzindo entregas do banco de dados relacional à interface em produção.
 
 <p align="center">✦ ────────── ◈ ────────── ✦</p>
 
